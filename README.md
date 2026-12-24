@@ -1,6 +1,6 @@
 # ♞ Chess Lite
 
-**Lightweight, open-source chess analysis for Chrome.** Explore a position on a Chess.com or Lichess analysis board, compare up to three Stockfish 18 lines, and export your study as PGN. The extension takes about **7.3 MB** unpacked. All evaluation runs locally.
+**Lightweight, open-source chess analysis for Chrome.** Explore a position on a Chess.com or Lichess analysis board, compare up to three Stockfish 18 lines, and export your board as PGN. The extension takes about **7.3 MB** unpacked. All evaluation runs locally.
 
 [**Download Chess Lite for Chrome**](https://github.com/vibecoder859-stack/chess-lite/releases/latest/download/ChessLite-Stockfish.zip) · [Releases](https://github.com/vibecoder859-stack/chess-lite/releases) · [Report an issue](https://github.com/vibecoder859-stack/chess-lite/issues)
 
@@ -59,6 +59,9 @@ node test.js
 ```
 
 Load the resulting **ChessLite** folder using the installation steps above. The Rust crate includes an earlier experimental search implementation. This version calls its board resolver only. Stockfish handles every displayed evaluation.
+
+I do not condone cheating. This is purely an educational program.
+
 
 ## License and credits
 
