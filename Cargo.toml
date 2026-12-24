@@ -1,0 +1,16 @@
+[package]
+name="chesslite"
+version="2.0.0"
+edition="2021"
+license="GPL-3.0-only"
+[lib]
+crate-type=["cdylib"]
+[dependencies]
+cozy-chess="0.3.4"
+[profile.release]
+opt-level=3
+lto=true
+codegen-units=1
+panic="abort"
+strip=true
+

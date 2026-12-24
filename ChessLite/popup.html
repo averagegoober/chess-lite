@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Chess Lite</title>
+<link rel="stylesheet" href="popup.css"></head><body>
+<header><span class="mark">♞</span><div><strong>Chess Lite</strong><small>STOCKFISH 18</small></div>
+<label class="master"><input type="checkbox" id="enabled" aria-label="Enable analysis" checked><span></span></label></header>
+<div id="status" role="status">Reading board…</div>
+<section>
+<h2>Search</h2>
+<label>Time per position<select id="time"><option value="60">60 ms</option><option value="120">120 ms</option><option value="220">220 ms</option><option value="250">250 ms</option><option value="500" selected>500 ms</option><option value="1000">1 second</option><option value="2000">2 seconds</option></select></label>
+<label>Depth limit <output id="limit">18</output></label>
+<input type="range" min="1" max="30" value="18" id="depth" aria-label="Depth limit">
+<label>Candidate lines<select id="lines"><option>1</option><option>2</option><option selected>3</option></select></label>
+</section><section>
+<h2>Board</h2>
+<label>Move arrows<input type="checkbox" checked id="arrows"></label>
+<label>Show expected reply<input type="checkbox" id="reply"></label>
+<label>Evaluation bar<input type="checkbox" checked id="bar"></label>
+<label>Best move color<select id="color"><option value="#23ba96">Jade</option><option value="#feab42">Amber</option><option value="#ce8fff">Violet</option></select></label>
+</section>
+<footer>Offline analysis · v2.1 <button id="reset">Reset settings</button></footer>
+<script src="popup.js"></script></body></html>

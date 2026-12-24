@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Chess Lite · Stockfish 18",
+  "version": "2.1.0",
+  "description": "Offline Stockfish 18 analysis with Rust board tracking.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "offscreen"
+  ],
+  "background": {
+    "service_worker": "engine.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.chess.com/*",
+        "https://*.lichess.org/*"
+      ],
+      "js": [
+        "board.js"
+      ]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "minimum_chrome_version": "116",
+  "cross_origin_opener_policy": {
+    "value": "same-origin"
+  },
+  "cross_origin_embedder_policy": {
+    "value": "require-corp"
+  }
+}
